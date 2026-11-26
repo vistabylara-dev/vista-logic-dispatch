@@ -2,6 +2,8 @@
 
 A public engineering case study for Vista’s interactive UAE delivery workflow. [Try the demo](https://www.vistabylara.com/services/logistics-software-development-dubai).
 
+[![Vista Logic dispatch workflow](assets/dispatch-workflow.png)](assets/dispatch-workflow.png)
+
 ## The operational problem
 
 An incomplete address can leave a delivery stuck between the driver, dispatcher and customer. The demo shows how an exception returns to a queue with an owner, a reason and a next action.
